@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+spacy
+nltk
+pandas
+numpy
+scikit-learn
+PyPDF2
+pdfminer.six
+python-docx
+pytest

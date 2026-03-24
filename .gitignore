@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+node_modules/
+.env
+*.pyc
+*.log
+dist/
+build/
+.DS_Store
+*.tsbuildinfo

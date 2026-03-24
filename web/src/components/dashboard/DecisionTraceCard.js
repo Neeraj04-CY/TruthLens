@@ -1,0 +1,6 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Workflow } from "lucide-react";
+import { DashboardCard, CardTitle } from "@/components/ui/cards";
+export default function DecisionTraceCard({ trace }) {
+    return (_jsxs(DashboardCard, { children: [_jsxs("div", { className: "flex items-center gap-2", children: [_jsx(Workflow, { className: "h-4 w-4 text-cyan-300" }), _jsx(CardTitle, { className: "text-lg font-medium normal-case tracking-normal text-white/90", children: "Decision Trace" })] }), _jsxs("div", { className: "mt-3 space-y-2 text-sm text-white/75", children: [_jsxs("p", { children: [_jsx("span", { className: "text-white/50", children: "Selected Statement: " }), trace.selected_statement] }), _jsxs("p", { children: [_jsx("span", { className: "text-white/50", children: "Score: " }), trace.score.toFixed(2)] }), _jsxs("p", { children: [_jsx("span", { className: "text-white/50", children: "Reason: " }), trace.reason] }), _jsxs("div", { children: [_jsx("p", { className: "text-white/50", children: "Penalty Summary:" }), _jsx("ul", { className: "mt-1 list-disc space-y-1 pl-5", children: trace.penalty_summary.map((penalty) => (_jsx("li", { children: penalty }, penalty))) })] })] })] }));
+}

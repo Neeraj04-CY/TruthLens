@@ -1,0 +1,4 @@
+Rahul is employed at TCS.
+Rahul is unemployed.
+Rahul works as a software engineer.
+Rahul has no job currently.
